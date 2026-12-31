@@ -1,0 +1,8 @@
+npm init -y
+npm i express mongoose dotenv
+src->app.js
+in root new file server.js , .env file in root , to connectit with MongoDB , opening atlas in website  and creating new project "interview-ai" then creating cluster , cluster meabs 'jis machine pe apka database chalne wala  hai uski configuration kya rahe gi' like storage and cpu, phir MONGO_URI fill karne ke baad 
+src me ek folder config aur config me ek file database.js , phir server.js se require karke terminal me call karna hai
+uske badd src me model naam ke folder aur usme user.model.js file phir 
+routes naam ka folder banane ke baad usme "auth.roter.js"  file creae karke uako "app.js' me require karna hai routes jitne bhi file create karannge unhe app.js me require kqrke hi use hoga
+phir auth.router ka api logic likhne ke liye controller create karna hoga
